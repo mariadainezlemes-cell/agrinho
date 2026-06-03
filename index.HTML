@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho: Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i> ProjAgrinho
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#tecnologia">Tecnologia</a></li>
+                <li><a href="#quiz">Desafio Quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio perfeito entre a alta produtividade no campo e a preservação do meio ambiente.</p>
+            <a href="#pilares" class="btn-principal">Descubra Como</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="secao">
+        <h2>Os Pilares do Equilíbrio</h2>
+        <p class="subtitulo">Como produzir alimentos garantindo o futuro do planeta.</p>
+        
+        <div class="cards-container">
+            <div class="card">
+                <i class="fa-solid fa-tractor icone-card"></i>
+                <h3>Produção Forte</h3>
+                <p>Uso de técnicas modernas para aumentar a eficiência por hectare, reduzindo a necessidade de abrir novas áreas de cultivo.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-droplet icone-card"></i>
+                <h3>Preservação</h3>
+                <p>Gestão inteligente da água, proteção de nascentes, rotação de culturas e manutenção das áreas de reserva legal.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-seedling icone-card"></i>
+                <h3>Sustentabilidade</h3>
+                <p>Práticas como o plantio direto e a integração lavoura-pecuária-floresta (ILPF) que sequestram carbono e regeneram o solo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="secao bg-claro">
+        <div class="conteudo-duplo">
+            <div class="texto-lado">
+                <h2>Tecnologia a Serviço da Natureza</h2>
+                <p>A tecnologia no campo não se opõe ao meio ambiente; ela é a maior aliada da sustentabilidade. Com drones, sensores IoT e análise de dados, o produtor aplica a quantidade exata de recursos (água, insumos), evitando desperdícios e protegendo a biodiversidade.</p>
+            </div>
+            <div class="imagem-lado">
+                <div class="box-tech">
+                    <i class="fa-solid fa-satellite-dish"></i>
+                    <span>Agricultura de Precisão</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="secao">
+        <h2>Quiz Sustentável</h2>
+        <p class="subtitulo">Teste seus conhecimentos sobre o Agro Sustentável!</p>
+        
+        <div class="quiz-container">
+            <div id="pergunta-box">
+                <p id="pergunta-texto">Carregando pergunta...</p>
+                <div id="opcoes-container">
+                    </div>
+            </div>
+            <div id="resultado-box" class="oculto">
+                <h3>Parabéns!</h3>
+                <p id="feedback-quiz"></p>
+                <button onclick="reiniciarQuiz()" class="btn-principal">Jogar Novamente</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Agro Forte, Futuro Sustentável. Desenvolvido para fins educativos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
